@@ -1,0 +1,10 @@
+abi_version=1.201.0
+builtins_platform=JS
+compiler_version=2.1.0
+depends=org.jetbrains.compose.runtime\:runtime org.jetbrains.compose.html\:html-core com.varabyte.kobweb\:kobweb-core org.jetbrains.compose.html\:internal-html-core-runtime com.varabyte.kobweb\:compose-html-ext com.varabyte.kobweb\:kobweb-worker-interface com.varabyte.kobweb\:browser-ext org.jetbrains.kotlinx\:kotlinx-coroutines-core org.jetbrains.kotlinx\:atomicfu org.jetbrains.kotlin\:kotlin-dom-api-compat kotlin
+ir_signature_versions=1,2
+jsOutputName=keyproviderdemo
+metadata_version=1.4.1
+serializedIrFileFingerprints=ayxrr8i0pjbr.259t7v1utkmds 329mqyxz5mdx6.1zym1qvgu4ob4 3g5dhf5ozy907.1obitgu4qje19
+serializedKlibFingerprint=3cr38ujb59sbh.3a3ugt7s7khhd
+unique_name=com.stevdza_san.keyproviderdemo\:site
